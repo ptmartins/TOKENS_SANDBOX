@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOKENS - SANDBOX</title>
+    <link rel="stylesheet" href="./tokens.css">
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+            padding: var(--spacing-lg);
+            color: var(--color-text-body);
+            max-inline-size: 600px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            color: var(--color-text-heading);
+            margin-block-end: var(--spacing-sm);
+        }
+
+        p {
+            margin-block-end: var(--spacing-lg);
+        }
+
+        .demo-box {
+            border: 1px solid var(--color-brand-secondary);
+            padding: var(--spacing-md);
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-md);
+        }
+
+    </style>
+</head>
+<body>
+    
+    <h1>Pipeline Token Tester</h1>
+    <p>Modify <code>src/tokens/tokens.json</code> to watch the values instantly recompile.</p>
+
+    <div class="demo-box">
+        <div>
+            <iw-tag> Active Token </iw-tag>
+        </div>  
+        <div>
+            <iw-input placeholder="Enter text..."></iw-input>
+        </div>
+        <div>
+            <iw-button>Submit Action</iw-button>
+        </div>
+    </div>
+
+    <script type="module" src="./index.ts"></script>
+</body>
+</html>

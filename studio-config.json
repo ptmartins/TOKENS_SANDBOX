@@ -1,0 +1,8 @@
+{
+  "source": ["src/tokens/tokens.json"],
+  "settings": {
+    "storageType": "github",
+    "name": "Sandbox Tokens",
+    "id": "main"
+  }
+}
