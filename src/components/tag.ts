@@ -1,25 +1,25 @@
 import { LitElement, html, css } from 'lit';
 import { customElement, property } from 'lit/decorators.js';
 
-@customElement('iw-input')
-export class MyInput extends LitElement {
-  @property({ type: String }) placeholder = '';
+@customElement('iw-tag')
+export class MyTag extends LitElement {
+  @property({ type: String }) label = '';
 
   static styles = css`
-    input {
-      border: 2px solid var(--color-brand-secondary);
-      padding: var(--spacing-sm);
+    :host {
+      display: inline-block;
+      background: var(--color-brand-success);
+      color: white;
       border-radius: 4px;
-      color: var(--color-text-body);
-      font-size: 1rem;
-    }
-    input:focus {
-      outline: none;
-      border-color: var(--color-brand-primary);
+      padding: calc(var(--spacing-sm) / 2) var(--spacing-sm);
+      font-size: 0.875rem;
+      font-weight: 600;
+      line-height: 1;
     }
   `;
 
   render() {
-    return html`<input type="text" placeholder="${this.placeholder}" />`;
+    const value = this.label || html`<slot></slot>`;
+    return html`${value}`;
   }
 }
